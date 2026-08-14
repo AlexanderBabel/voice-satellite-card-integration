@@ -160,6 +160,10 @@ export class UIBroadcastProxy {
     for (const c of this._cards) c.ui.showFinancialPanel(data);
   }
 
+  showLovelacePanel(config) {
+    for (const c of this._cards) c.ui.showLovelacePanel(config);
+  }
+
   showLightbox(src) {
     for (const c of this._cards) c.ui.showLightbox(src);
   }

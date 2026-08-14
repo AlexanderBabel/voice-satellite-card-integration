@@ -91,6 +91,10 @@ export class ChatManager {
     this._card.ui.showFinancialPanel(data);
   }
 
+  addLovelace(config) {
+    this._card.ui.showLovelacePanel(config);
+  }
+
   addAssistant(text) {
     // With the response hidden there is no bubble to take the dots'
     // place, so removing them reflows the chat and makes the earlier

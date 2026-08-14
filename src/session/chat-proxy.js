@@ -92,6 +92,10 @@ export class ChatBroadcastProxy {
     for (const c of this._cards) c.chat.addFinancial(data);
   }
 
+  addLovelace(config) {
+    for (const c of this._cards) c.chat.addLovelace(config);
+  }
+
   clear() {
     this._streamedResponse = '';
     for (const c of this._cards) c.chat.clear();

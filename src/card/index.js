@@ -185,6 +185,7 @@ export class VoiceSatelliteCard extends HTMLElement {
 
   set hass(hass) {
     this._hass = hass;
+    this._ui.setLovelaceHass(hass);
 
     if (!this._engineOwned) return;
     if (isEditorPreview(this)) return;

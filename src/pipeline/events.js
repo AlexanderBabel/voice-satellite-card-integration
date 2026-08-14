@@ -237,6 +237,14 @@ export function handleIntentProgress(mgr, eventData) {
       return;
     }
 
+    // Any tool can hand the satellite a Lovelace card to draw, by putting a
+    // card config in its result. Checked before the shapes above so a tool that
+    // sends both gets the card it asked for rather than a guess at its payload.
+    if (toolResult?.card && typeof toolResult.card === 'object') {
+      mgr.card.chat.addLovelace(toolResult.card);
+      return;
+    }
+
     const results = toolResult?.results;
     if (Array.isArray(results)) {
       const videos = results.filter(r => r.video_id);

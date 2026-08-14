@@ -637,6 +637,8 @@ export class MiniUIManager {
   showVideoPanel() {}
   showWeatherPanel() {}
   showFinancialPanel() {}
+  showLovelacePanel() {}
+  setLovelaceHass() {}
   hasVisibleImages() { return false; }
   showLightbox() {}
   showVideoLightbox() {}
